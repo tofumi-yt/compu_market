@@ -1,0 +1,694 @@
+[
+  {
+    "name": "Aerocool Super Gaming",
+    "category": "case",
+    "price": 6000,
+    "image": "case/Aerocool Super Gaming.webp",
+    "stock": 5,
+    "badge": "Compu Market"
+  },
+  {
+    "name": "Aerocool Wood",
+    "category": "case",
+    "price": 6750,
+    "image": "case/Aerocool Wood.webp",
+    "stock": 6,
+    "badge": "Выбор магазина"
+  },
+  {
+    "name": "Asus Evangelion",
+    "category": "case",
+    "price": 7500,
+    "image": "case/Asus Evangelion.jpeg",
+    "stock": 7,
+    "badge": "В наличии"
+  },
+  {
+    "name": "Deepcool Matrex 3D",
+    "category": "case",
+    "price": 8250,
+    "image": "case/Deepcool Matrex 3D.webp",
+    "stock": 8,
+    "badge": "Compu Market"
+  },
+  {
+    "name": "Deepcool matrex 50",
+    "category": "case",
+    "price": 9000,
+    "image": "case/Deepcool matrex 50.webp",
+    "stock": 9,
+    "badge": "Выбор магазина"
+  },
+  {
+    "name": "Sunter Office Mini",
+    "category": "case",
+    "price": 6000,
+    "image": "case/Sunter Office Mini.jpg",
+    "stock": 10,
+    "badge": "В наличии"
+  },
+  {
+    "name": "Sunter Office Standard",
+    "category": "case",
+    "price": 6750,
+    "image": "case/Sunter Office Standard.jpg",
+    "stock": 11,
+    "badge": "Compu Market"
+  },
+  {
+    "name": "Aerocool Waterpro 360",
+    "category": "cooler",
+    "price": 3500,
+    "image": "cooler/Aerocool Waterpro 360.jpg",
+    "stock": 5,
+    "badge": "Compu Market"
+  },
+  {
+    "name": "AMD box cooler",
+    "category": "cooler",
+    "price": 4200,
+    "image": "cooler/AMD box cooler.webp",
+    "stock": 6,
+    "badge": "Выбор магазина"
+  },
+  {
+    "name": "Deepcool gamax 400",
+    "category": "cooler",
+    "price": 4900,
+    "image": "cooler/Deepcool gamax 400.webp",
+    "stock": 7,
+    "badge": "В наличии"
+  },
+  {
+    "name": "Deepcool gamax 600",
+    "category": "cooler",
+    "price": 5600,
+    "image": "cooler/Deepcool gamax 600.webp",
+    "stock": 8,
+    "badge": "Compu Market"
+  },
+  {
+    "name": "Deepcool WaterGlass 360",
+    "category": "cooler",
+    "price": 6300,
+    "image": "cooler/Deepcool WaterGlass 360.webp",
+    "stock": 9,
+    "badge": "Выбор магазина"
+  },
+  {
+    "name": "Intel box cooler pro",
+    "category": "cooler",
+    "price": 3500,
+    "image": "cooler/Intel box cooler pro.webp",
+    "stock": 10,
+    "badge": "В наличии"
+  },
+  {
+    "name": "Intel box cooler",
+    "category": "cooler",
+    "price": 4200,
+    "image": "cooler/Intel box cooler.png",
+    "stock": 11,
+    "badge": "Compu Market"
+  },
+  {
+    "name": "Apple Earpods",
+    "category": "headset",
+    "price": 3500,
+    "image": "headset/Apple Earpods.jpg",
+    "stock": 5,
+    "badge": "Compu Market"
+  },
+  {
+    "name": "Fifine Gaming",
+    "category": "headset",
+    "price": 4200,
+    "image": "headset/Fifine Gaming.webp",
+    "stock": 6,
+    "badge": "Выбор магазина"
+  },
+  {
+    "name": "HyperX Cloud",
+    "category": "headset",
+    "price": 4900,
+    "image": "headset/HyperX Cloud.webp",
+    "stock": 7,
+    "badge": "В наличии"
+  },
+  {
+    "name": "Logitech G321",
+    "category": "headset",
+    "price": 5600,
+    "image": "headset/Logitech G321.webp",
+    "stock": 8,
+    "badge": "Compu Market"
+  },
+  {
+    "name": "Logitech light",
+    "category": "headset",
+    "price": 6300,
+    "image": "headset/Logitech light.webp",
+    "stock": 9,
+    "badge": "Выбор магазина"
+  },
+  {
+    "name": "RAZER Deathhead",
+    "category": "headset",
+    "price": 3500,
+    "image": "headset/RAZER Deathhead.webp",
+    "stock": 10,
+    "badge": "В наличии"
+  },
+  {
+    "name": "RAZER Low",
+    "category": "headset",
+    "price": 4200,
+    "image": "headset/RAZER Low.webp",
+    "stock": 11,
+    "badge": "Compu Market"
+  },
+  {
+    "name": "A4Tech Bloody mini",
+    "category": "keyboard",
+    "price": 2500,
+    "image": "keyboard/A4Tech Bloody mini.jpg",
+    "stock": 5,
+    "badge": "Compu Market"
+  },
+  {
+    "name": "A4Tech Bloody",
+    "category": "keyboard",
+    "price": 3200,
+    "image": "keyboard/A4Tech Bloody.png",
+    "stock": 6,
+    "badge": "Выбор магазина"
+  },
+  {
+    "name": "A4Tech super mini",
+    "category": "keyboard",
+    "price": 3900,
+    "image": "keyboard/A4Tech super mini.jpg",
+    "stock": 7,
+    "badge": "В наличии"
+  },
+  {
+    "name": "Logitech Advanced Ergo",
+    "category": "keyboard",
+    "price": 4600,
+    "image": "keyboard/Logitech Advanced Ergo.webp",
+    "stock": 8,
+    "badge": "Compu Market"
+  },
+  {
+    "name": "Logitech Gaming mini",
+    "category": "keyboard",
+    "price": 5300,
+    "image": "keyboard/Logitech Gaming mini.webp",
+    "stock": 9,
+    "badge": "Выбор магазина"
+  },
+  {
+    "name": "Logitech Office",
+    "category": "keyboard",
+    "price": 2500,
+    "image": "keyboard/Logitech Office.webp",
+    "stock": 10,
+    "badge": "В наличии"
+  },
+  {
+    "name": "Logitech Pink",
+    "category": "keyboard",
+    "price": 3200,
+    "image": "keyboard/Logitech Pink.jpeg",
+    "stock": 11,
+    "badge": "Compu Market"
+  },
+  {
+    "name": "Adata 2x8 GB",
+    "category": "memory",
+    "price": 4500,
+    "image": "memory/Adata 2x8 GB.webp",
+    "stock": 5,
+    "badge": "Compu Market"
+  },
+  {
+    "name": "Crucial 4 GB",
+    "category": "memory",
+    "price": 5200,
+    "image": "memory/Crucial 4 GB.webp",
+    "stock": 6,
+    "badge": "Выбор магазина"
+  },
+  {
+    "name": "Crucial 8 GB",
+    "category": "memory",
+    "price": 5900,
+    "image": "memory/Crucial 8 GB.jpg",
+    "stock": 7,
+    "badge": "В наличии"
+  },
+  {
+    "name": "GSKILL 2x16 GB",
+    "category": "memory",
+    "price": 6600,
+    "image": "memory/GSKILL 2x16 GB.jpeg",
+    "stock": 8,
+    "badge": "Compu Market"
+  },
+  {
+    "name": "Hynix 32 GB",
+    "category": "memory",
+    "price": 7300,
+    "image": "memory/Hynix 32 GB.webp",
+    "stock": 9,
+    "badge": "Выбор магазина"
+  },
+  {
+    "name": "Kingstion FURY 2x16 GB",
+    "category": "memory",
+    "price": 4500,
+    "image": "memory/Kingstion FURY 2x16 GB.webp",
+    "stock": 10,
+    "badge": "В наличии"
+  },
+  {
+    "name": "Kingston FURY 16 GB",
+    "category": "memory",
+    "price": 5200,
+    "image": "memory/Kingston FURY 16 GB.webp",
+    "stock": 11,
+    "badge": "Compu Market"
+  },
+  {
+    "name": "AOC Gaming QHD",
+    "category": "monitor",
+    "price": 12000,
+    "image": "monitor/AOC Gaming QHD.webp",
+    "stock": 5,
+    "badge": "Compu Market"
+  },
+  {
+    "name": "AOC Office FHD",
+    "category": "monitor",
+    "price": 13500,
+    "image": "monitor/AOC Office FHD.webp",
+    "stock": 6,
+    "badge": "Выбор магазина"
+  },
+  {
+    "name": "Apple Monitor 4k",
+    "category": "monitor",
+    "price": 15000,
+    "image": "monitor/Apple Monitor 4k.jpeg",
+    "stock": 7,
+    "badge": "В наличии"
+  },
+  {
+    "name": "Asus Ultra Wide 4K",
+    "category": "monitor",
+    "price": 16500,
+    "image": "monitor/Asus Ultra Wide 4K.webp",
+    "stock": 8,
+    "badge": "Compu Market"
+  },
+  {
+    "name": "LG Simple HD",
+    "category": "monitor",
+    "price": 18000,
+    "image": "monitor/LG Simple HD.jpg",
+    "stock": 9,
+    "badge": "Выбор магазина"
+  },
+  {
+    "name": "Philips Home FHD",
+    "category": "monitor",
+    "price": 12000,
+    "image": "monitor/Philips Home FHD.jpg",
+    "stock": 10,
+    "badge": "В наличии"
+  },
+  {
+    "name": "AsRock Office MATX",
+    "category": "motherboard",
+    "price": 9000,
+    "image": "motherboard/AsRock Office MATX.webp",
+    "stock": 5,
+    "badge": "Compu Market"
+  },
+  {
+    "name": "AsRock TUF ITX",
+    "category": "motherboard",
+    "price": 10125,
+    "image": "motherboard/AsRock TUF ITX.jpg",
+    "stock": 6,
+    "badge": "Выбор магазина"
+  },
+  {
+    "name": "Asus Evangelion ATX",
+    "category": "motherboard",
+    "price": 11250,
+    "image": "motherboard/Asus Evangelion ATX.webp",
+    "stock": 7,
+    "badge": "В наличии"
+  },
+  {
+    "name": "Asus EXTREME EATX",
+    "category": "motherboard",
+    "price": 12375,
+    "image": "motherboard/Asus EXTREME EATX.png",
+    "stock": 8,
+    "badge": "Compu Market"
+  },
+  {
+    "name": "MSI Gaming ATX",
+    "category": "motherboard",
+    "price": 13500,
+    "image": "motherboard/MSI Gaming ATX.png",
+    "stock": 9,
+    "badge": "Выбор магазина"
+  },
+  {
+    "name": "MSI Pro ATX",
+    "category": "motherboard",
+    "price": 9000,
+    "image": "motherboard/MSI Pro ATX.webp",
+    "stock": 10,
+    "badge": "В наличии"
+  },
+  {
+    "name": "A4Tech Mini Pink",
+    "category": "mouse",
+    "price": 1800,
+    "image": "mouse/A4Tech Mini Pink.jpg",
+    "stock": 5,
+    "badge": "Compu Market"
+  },
+  {
+    "name": "A4Tech VXE",
+    "category": "mouse",
+    "price": 2500,
+    "image": "mouse/A4Tech VXE.webp",
+    "stock": 6,
+    "badge": "Выбор магазина"
+  },
+  {
+    "name": "Genius Office",
+    "category": "mouse",
+    "price": 3200,
+    "image": "mouse/Genius Office.webp",
+    "stock": 7,
+    "badge": "В наличии"
+  },
+  {
+    "name": "Logitech Ergo",
+    "category": "mouse",
+    "price": 3900,
+    "image": "mouse/Logitech Ergo.webp",
+    "stock": 8,
+    "badge": "Compu Market"
+  },
+  {
+    "name": "Logitech Gaming",
+    "category": "mouse",
+    "price": 4600,
+    "image": "mouse/Logitech Gaming.webp",
+    "stock": 9,
+    "badge": "Выбор магазина"
+  },
+  {
+    "name": "MSI Advanced Gaming",
+    "category": "mouse",
+    "price": 1800,
+    "image": "mouse/MSI Advanced Gaming.webp",
+    "stock": 10,
+    "badge": "В наличии"
+  },
+  {
+    "name": "AMD Ryzen 5 5600",
+    "category": "processor",
+    "price": 14000,
+    "image": "processor/AMD Ryzen 5 5600.webp",
+    "stock": 5,
+    "badge": "Compu Market",
+    "powerW": 65
+  },
+  {
+    "name": "AMD Ryzen 5 7500F",
+    "category": "processor",
+    "price": 15750,
+    "image": "processor/AMD Ryzen 5 7500F.jpg",
+    "stock": 6,
+    "badge": "Выбор магазина",
+    "powerW": 65
+  },
+  {
+    "name": "AMD Ryzen 9 9950x",
+    "category": "processor",
+    "price": 17500,
+    "image": "processor/AMD Ryzen 9 9950x.webp",
+    "stock": 7,
+    "badge": "В наличии",
+    "powerW": 170
+  },
+  {
+    "name": "Intel Core i5 10400F",
+    "category": "processor",
+    "price": 19250,
+    "image": "processor/Intel Core i5 10400F.webp",
+    "stock": 8,
+    "badge": "Compu Market",
+    "powerW": 65
+  },
+  {
+    "name": "Intel Core i5 12400",
+    "category": "processor",
+    "price": 21000,
+    "image": "processor/Intel Core i5 12400.webp",
+    "stock": 9,
+    "badge": "Выбор магазина",
+    "powerW": 65
+  },
+  {
+    "name": "Intel Core i9 14900k",
+    "category": "processor",
+    "price": 14000,
+    "image": "processor/Intel Core i9 14900k.webp",
+    "stock": 10,
+    "badge": "В наличии",
+    "powerW": 253
+  },
+  {
+    "name": "Adata ssd 256 GB",
+    "category": "ssd",
+    "price": 3000,
+    "image": "storage/Adata ssd 256 GB.jpg",
+    "stock": 5,
+    "badge": "Compu Market"
+  },
+  {
+    "name": "Crucial ssd 512 GB",
+    "category": "ssd",
+    "price": 3700,
+    "image": "storage/Crucial ssd 512 GB.jpg",
+    "stock": 6,
+    "badge": "Выбор магазина"
+  },
+  {
+    "name": "GIGABYTE ssd 1 TB",
+    "category": "ssd",
+    "price": 4400,
+    "image": "storage/GIGABYTE ssd 1 TB.webp",
+    "stock": 7,
+    "badge": "В наличии"
+  },
+  {
+    "name": "Kingstion ssd 128 GB",
+    "category": "ssd",
+    "price": 5100,
+    "image": "storage/Kingstion ssd 128 GB.jpg",
+    "stock": 8,
+    "badge": "Compu Market"
+  },
+  {
+    "name": "Toshiba P300 2 TB",
+    "category": "hdd",
+    "price": 5000,
+    "image": "storage/Toshiba P300 2 TB.jpg",
+    "stock": 5,
+    "badge": "Compu Market"
+  },
+  {
+    "name": "Toshiba P300 3 TB",
+    "category": "hdd",
+    "price": 5700,
+    "image": "storage/Toshiba P300 3 TB.jpg",
+    "stock": 6,
+    "badge": "Выбор магазина"
+  },
+  {
+    "name": "WD Black 1 TB",
+    "category": "hdd",
+    "price": 6400,
+    "image": "storage/WD Black 1 TB.jpg",
+    "stock": 7,
+    "badge": "В наличии"
+  },
+  {
+    "name": "WD Green ssd 2 TB",
+    "category": "ssd",
+    "price": 5800,
+    "image": "storage/WD Green ssd 2 TB.webp",
+    "stock": 9,
+    "badge": "Выбор магазина"
+  },
+  {
+    "name": "AMD RX 580 8 GB",
+    "category": "videocard",
+    "price": 35000,
+    "image": "videocard/AMD RX 580 8 GB.jpg",
+    "stock": 5,
+    "badge": "Compu Market",
+    "powerW": 185
+  },
+  {
+    "name": "AMD RX 9060 XT 16 GB",
+    "category": "videocard",
+    "price": 39375,
+    "image": "videocard/AMD RX 9060 XT 16 GB.webp",
+    "stock": 6,
+    "badge": "Выбор магазина",
+    "powerW": 160
+  },
+  {
+    "name": "NVIDIA GT 1030 2 GB",
+    "category": "videocard",
+    "price": 43750,
+    "image": "videocard/NVIDIA GT 1030 2 GB.jpeg",
+    "stock": 7,
+    "badge": "В наличии",
+    "powerW": 30
+  },
+  {
+    "name": "NVIDIA GTX 1050 TI 4 GB",
+    "category": "videocard",
+    "price": 48125,
+    "image": "videocard/NVIDIA GTX 1050 TI 4 GB.jpg",
+    "stock": 8,
+    "badge": "Compu Market",
+    "powerW": 75
+  },
+  {
+    "name": "NVIDIA GTX 1080 TI 12 GB",
+    "category": "videocard",
+    "price": 52500,
+    "image": "videocard/NVIDIA GTX 1080 TI 12 GB.png",
+    "stock": 9,
+    "badge": "Выбор магазина",
+    "powerW": 250
+  },
+  {
+    "name": "NVIDIA RTX 3090 24 GB",
+    "category": "videocard",
+    "price": 35000,
+    "image": "videocard/NVIDIA RTX 3090 24 GB.webp",
+    "stock": 10,
+    "badge": "В наличии",
+    "powerW": 350
+  },
+  {
+    "name": "NVIDIA RTX 5060 8 GB",
+    "category": "videocard",
+    "price": 39375,
+    "image": "videocard/NVIDIA RTX 5060 8 GB.jpg",
+    "stock": 11,
+    "badge": "Compu Market",
+    "powerW": 145
+  },
+  {
+    "name": "NVIDIA RTX 5080 16 GB",
+    "category": "videocard",
+    "price": 43750,
+    "image": "videocard/NVIDIA RTX 5080 16 GB.webp",
+    "stock": 12,
+    "badge": "Выбор магазина",
+    "powerW": 360
+  },
+  {
+    "name": "Logitech webcam FHD",
+    "category": "webcam",
+    "price": 3500,
+    "image": "webcam/Logitech webcam FHD.jpg",
+    "stock": 5,
+    "badge": "Compu Market"
+  },
+  {
+    "name": "Logitech webcam HD",
+    "category": "webcam",
+    "price": 4200,
+    "image": "webcam/Logitech webcam HD.webp",
+    "stock": 6,
+    "badge": "Выбор магазина"
+  },
+  {
+    "name": "RAZER KIYO webcam 4K",
+    "category": "webcam",
+    "price": 4900,
+    "image": "webcam/RAZER KIYO webcam 4K.jpg",
+    "stock": 7,
+    "badge": "В наличии"
+  },
+  {
+    "name": "Aerocool KCAS 1000W",
+    "category": "power_supply",
+    "price": 9990,
+    "image": "power_supply/aerocool kcas 1000w.jpg",
+    "stock": 5,
+    "badge": "1000 Вт",
+    "powerW": 1000
+  },
+  {
+    "name": "Deepcool DQ850 850W",
+    "category": "power_supply",
+    "price": 8490,
+    "image": "power_supply/deepcool dq850.jpg",
+    "stock": 6,
+    "badge": "850 Вт",
+    "powerW": 850
+  },
+  {
+    "name": "Deepcool PF500 500W",
+    "category": "power_supply",
+    "price": 3990,
+    "image": "power_supply/deepcool pf500.webp",
+    "stock": 7,
+    "badge": "500 Вт",
+    "powerW": 500
+  },
+  {
+    "name": "FSP PNR 400W",
+    "category": "power_supply",
+    "price": 2990,
+    "image": "power_supply/fsp pnr 400w.webp",
+    "stock": 8,
+    "badge": "400 Вт",
+    "powerW": 400
+  },
+  {
+    "name": "MSI A750GF 750W",
+    "category": "power_supply",
+    "price": 7990,
+    "image": "power_supply/msi a750gf.jpg",
+    "stock": 6,
+    "badge": "750 Вт",
+    "powerW": 750
+  },
+  {
+    "name": "MSI PRO 600W",
+    "category": "power_supply",
+    "price": 5490,
+    "image": "power_supply/msi pro 600w.webp",
+    "stock": 7,
+    "badge": "600 Вт",
+    "powerW": 600
+  }
+]

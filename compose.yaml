@@ -1,0 +1,37 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: compu_market
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-compu_market_local}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d compu_market"]
+      interval: 5s
+      timeout: 5s
+      retries: 15
+    restart: unless-stopped
+
+  app:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://db:5432/compu_market
+      SPRING_DATASOURCE_USERNAME: postgres
+      SPRING_DATASOURCE_PASSWORD: ${POSTGRES_PASSWORD:-compu_market_local}
+      ADMIN_NAME: ${ADMIN_NAME:-admin}
+      ADMIN_PHONE: ${ADMIN_PHONE:-123456}
+      STORE_IMAGE_FOLDER: /app/photos
+    ports:
+      - "${APP_PORT:-8080}:8080"
+    volumes:
+      - "${FINAL_PROJECT_IMAGES:-./src/main/resources/static/images}:/app/photos:ro"
+    restart: unless-stopped
+
+volumes:
+  postgres_data:
+
