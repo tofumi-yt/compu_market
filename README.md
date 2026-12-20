@@ -2,6 +2,13 @@
 
 Учебный интернет-магазин компьютерных комплектующих и периферии на Java 17, Spring Boot и PostgreSQL. Проект включает REST API, каталог, корзину, оформление заказов, конфигуратор ПК, личный кабинет и панель администратора.
 
+## Скриншоты
+
+<img width="977" height="509" alt="image" src="https://github.com/user-attachments/assets/4d1ee459-def8-49b2-aaf4-8305b7c2d4c6" />
+<img width="988" height="744" alt="image" src="https://github.com/user-attachments/assets/aa3f12f7-efe5-435a-828c-6adca5311da9" />
+
+
+
 ## Что используется
 
 - Java 17, Spring Boot 3.4.5, Spring Web, Spring JDBC (`JdbcTemplate`), Maven.
